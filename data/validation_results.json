@@ -1,0 +1,177 @@
+{
+  "tier1_full": {
+    "Backbone Only": {
+      "n": 7367,
+      "r2": 0.8156925545875553,
+      "rmse_K": 48.38181334929142,
+      "mae_K": 34.295164415894945
+    },
+    "Side-Chain Only": {
+      "n": 7367,
+      "r2": 0.43081729843677175,
+      "rmse_K": 85.02302415725734,
+      "mae_K": 64.04994552520768
+    },
+    "Full-Polymer Only": {
+      "n": 7367,
+      "r2": 0.8651950091662632,
+      "rmse_K": 41.37744665719678,
+      "mae_K": 28.66246694587508
+    },
+    "Hierarchical Multi-Level (All 3)": {
+      "n": 7367,
+      "r2": 0.8891169753102118,
+      "rmse_K": 37.52694700721485,
+      "mae_K": 25.594191998405336
+    }
+  },
+  "tier1_coating": {
+    "Backbone Only": {
+      "n": 1895,
+      "r2": 0.4491883504787971,
+      "rmse_K": 57.343444483943784,
+      "mae_K": 41.99534376425182
+    },
+    "Side-Chain Only": {
+      "n": 1895,
+      "r2": 0.439549325797972,
+      "rmse_K": 57.843014198006394,
+      "mae_K": 41.66212449472677
+    },
+    "Full-Polymer Only": {
+      "n": 1895,
+      "r2": 0.6529156593869888,
+      "rmse_K": 45.51973530727174,
+      "mae_K": 30.98904672449988
+    },
+    "Hierarchical Multi-Level (All 3)": {
+      "n": 1895,
+      "r2": 0.7165092450511859,
+      "rmse_K": 41.13880462700559,
+      "mae_K": 27.376917439354415
+    }
+  },
+  "tier1_per_class": {
+    "Polyacrylics": {
+      "n": 617,
+      "r2": 0.7171147930481233,
+      "rmse_K": 36.02795236784398,
+      "mae_K": 25.24347002200102,
+      "mean_tg_K": 341.3843922204215
+    },
+    "Polystyrenes": {
+      "n": 241,
+      "r2": 0.5877684734613492,
+      "rmse_K": 41.88502031416695,
+      "mae_K": 28.609266110984493,
+      "mean_tg_K": 370.0823029045643
+    },
+    "Polyesters": {
+      "n": 660,
+      "r2": 0.8369715349185287,
+      "rmse_K": 36.27721950658304,
+      "mae_K": 23.737978756559176,
+      "mean_tg_K": 365.9299015151516
+    },
+    "Polyurethanes": {
+      "n": 123,
+      "r2": 0.2781373229443961,
+      "rmse_K": 45.36688542842893,
+      "mae_K": 29.16952266400137,
+      "mean_tg_K": 347.4565040650407
+    },
+    "Polyvinyls": {
+      "n": 254,
+      "r2": 0.539418385793567,
+      "rmse_K": 52.28212752666435,
+      "mae_K": 35.493156968461015,
+      "mean_tg_K": 347.23789370078737
+    }
+  },
+  "conformal_90": {
+    "n_train": 1326,
+    "n_cal": 284,
+    "n_test": 285,
+    "q_hat_K": 61.14360943272305,
+    "empirical_coverage": 0.8982456140350877,
+    "test_r2": 0.7132648754123321,
+    "test_mae_K": 25.838797745369874
+  },
+  "top_features": [
+    {
+      "feature": "fullpolymerlevel.features.num_rings_sum_fullpolymerfeaturizer",
+      "importance_mean": 0.6068555199348625
+    },
+    {
+      "feature": "fullpolymerlevel.features.num_rotatable_bonds_sum_fullpolymerfeaturizer",
+      "importance_mean": 0.31497803616748676
+    },
+    {
+      "feature": "fullpolymerlevel.features.balaban_j_index_sum_fullpolymerfeaturizer",
+      "importance_mean": 0.07574008993266083
+    },
+    {
+      "feature": "fullpolymerlevel.features.max_estate_index_sum_fullpolymerfeaturizer",
+      "importance_mean": 0.05027476918482178
+    },
+    {
+      "feature": "backbonelevel.features.num_non_aromatic_rings_sum_backbonefeaturizer",
+      "importance_mean": 0.042487971774081736
+    },
+    {
+      "feature": "sidechainlevel.features.num_rotatable_bonds_sidechainfeaturizer_sum",
+      "importance_mean": 0.02415838560317616
+    },
+    {
+      "feature": "backbonelevel.features.smr_vsa5_sum_backbonefeaturizer",
+      "importance_mean": 0.02394730933514927
+    },
+    {
+      "feature": "backbonelevel.features.fp_density_morgan1_sum_backbonefeaturizer",
+      "importance_mean": 0.021910516975431015
+    },
+    {
+      "feature": "fullpolymerlevel.features.fp_density_morgan1_sum_fullpolymerfeaturizer",
+      "importance_mean": 0.021812227139264884
+    },
+    {
+      "feature": "fullpolymerlevel.features.num_hbond_donors_sum_fullpolymerfeaturizer",
+      "importance_mean": 0.015160339627874308
+    }
+  ],
+  "tier2_pmc8512759": {
+    "n": 14,
+    "target": "Water Absorption (wt.%)",
+    "r2": -0.4802135053889858,
+    "rmse": 1.6983020931931354,
+    "mae": 1.3781211862244926,
+    "pearson_r": -0.23464049946675375
+  },
+  "tier2_pmc12737255_Sa": {
+    "n": 15,
+    "r2": 0.6621417137025363,
+    "rmse_um": 0.12829760526730968,
+    "mae_um": 0.10112884388820384,
+    "pearson_r": 0.8189422186791895
+  },
+  "tier2_pmc12737255_Crack": {
+    "n": 15,
+    "r2": 0.8566420759208024,
+    "rmse": 31.311848418566,
+    "mae": 23.761486507936514,
+    "pearson_r": 0.9551998867029088
+  },
+  "tier2_pmc7285111": {
+    "n": 4,
+    "pearson_ve_vs_gloss": 0.8287686986003947,
+    "pearson_ve_vs_abrasion": -0.7686667135802255
+  },
+  "tier2_pmc8512759_controlled": {
+    "n": 9,
+    "target": "Water Absorption (wt.%)",
+    "r2": 0.7414200667378906,
+    "rmse": 0.5791570307515287,
+    "mae": 0.4867438659618098,
+    "pearson_r": 0.8917994362183804
+  }
+}

@@ -1,0 +1,5 @@
+group,spi_g,tg_dma_C,E_glassy_MPa,E_rubbery_MPa,ve_1e3_mol_m3,gloss_60_GU,pencil_H_num,adhesion_lvl,abrasion_g
+A1 (0 g SPI),0,41.4,38.12,0.2,0.02,48.2,0,0,0.032
+A2 (1 g SPI),1,45.4,68.59,2.52,0.28,55.1,0,0,0.015
+A3 (3 g SPI),3,38.8,105.99,3.09,0.35,65.1,2,1,0.023
+A4 (4 g SPI),4,35.0,25.91,2.41,0.28,67.3,3,1,0.022
